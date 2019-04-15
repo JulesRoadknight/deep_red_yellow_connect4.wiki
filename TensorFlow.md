@@ -45,6 +45,8 @@ c = a + b
 sess = tf.Session()
 print(sess.run(c, {a: 1, b:5})) .  << 1 and 5 are tensors, the pipeline is the flow. Tensors can be matrices, vectors...
 ```
+matmul: matrix multiplication
+
 
 
 
