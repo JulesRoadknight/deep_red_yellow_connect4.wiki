@@ -7,6 +7,8 @@
 - People can see what needs to be done on Trello
 - 2-day sprints
 
+- regular breaks
+
 ## Blog
 
 - daily rotation per person
