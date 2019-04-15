@@ -1,4 +1,4 @@
-
+## Install TensorFlow
 https://www.tensorflow.org/install/pip
 
 ```
@@ -26,6 +26,26 @@ We're using the version for beginners: ```tensorflow``` —Latest stable release
 $ pip install --upgrade tensorflow
 ```
 To see tensore flow, type ```$ pip list```
+
+Now in the virtual environment we're running python3.
+
+
+
+## Hello World in python
+
+https://www.sohamkamani.com/blog/2018/01/07/tensorflow-introduction/
+```
+import tensorflow as tf
+
+a = tf.placeholder(tf.float32) .   << placeholders require values to be passed in the sess.run()
+b = tf.placeholder(tf.float32)
+
+c = a + b
+
+sess = tf.Session()
+print(sess.run(c, {a: 1, b:5})) .  << 1 and 5 are tensors, the pipeline is the flow. Tensors can be matrices, vectors...
+```
+
 
 
 
