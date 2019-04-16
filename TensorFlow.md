@@ -4,7 +4,7 @@ https://www.tensorflow.org/install/pip
 ```
 $ brew uninstall force python 
 
-$ pip install virtualenv
+$ sudo pip install virtualenv
 
 $ sudo pip3 install -U virtualenv
 
