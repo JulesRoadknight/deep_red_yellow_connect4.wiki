@@ -5,14 +5,23 @@ In your virtual environment run:
 `pip install pytest`
 
 ## Writing your first test
+Setup your enviroment with the following file structure
 
+```
+-Project folder 
+  -lib
+     --hello_world.py
+  -test
+     --hello_world_test.py
+```
+All your tests must be suffixed by _test for pytest to find them.
 ```
 # Import the module to use pytest functions
 import pytest 
 
 # Add your package folder to the system path so it can find your modules
 import sys
-sys.path.insert(0,'/Users/student/Projects/Python_Playground/lib')
+sys.path.insert(0,'/path/to/production/code')
 
 # Import the module you want to test 
 import hello_world as hw
@@ -24,3 +33,11 @@ def test_assertion():
     assert hw.hello() == "hello world!"
 
 ```
+
+Now run `pytest` and you should see a failing test beacuase `hello()` does not exist. 
+```
+def hello():
+  return "hello world!"
+```
+
+Run `pytest` again and your test should pass!
