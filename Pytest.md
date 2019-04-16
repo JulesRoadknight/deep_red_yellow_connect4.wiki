@@ -21,7 +21,7 @@ import pytest
 
 # Add your package folder to the system path so it can find your modules
 import sys
-sys.path.insert(0,'/path/to/production/code')
+sys.path.insert(0,'/path/to/production/code') << You don't do this for the repo file, because the path is different for each computer. See below. 
 
 # Import the module you want to test 
 import hello_world as hw
@@ -41,3 +41,10 @@ def hello():
 ```
 
 Run `pytest` again and your test should pass!
+```
+In order to get the absolute path on everyone's computer, you need to use an absolute path: 
+```
+# in test/connect4_test.py
+Import os
+sys.path.isnert(0, os.path.abspath("lib"))
+```
