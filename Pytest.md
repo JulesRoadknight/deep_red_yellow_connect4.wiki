@@ -46,6 +46,8 @@ In order to get the absolute path on everyone's computer, you need to use an abs
 ```
 In test/connect4_test.py
 ```
+# Changing the variable path
+```
 Import os
 sys.path.isnert(0, os.path.abspath("lib"))
 ```
