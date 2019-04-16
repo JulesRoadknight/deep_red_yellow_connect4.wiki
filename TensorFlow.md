@@ -1,6 +1,15 @@
 ## Install TensorFlow
 https://www.tensorflow.org/install/pip
 
+Check you have the following versions:
+```
+python3 --version
+pip3 --version
+virtualenv --version
+
+```
+If not, run the following commands to install/update everything: 
+
 ```
 $ brew uninstall force python 
 
