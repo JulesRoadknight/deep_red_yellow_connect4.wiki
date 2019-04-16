@@ -2,7 +2,7 @@
 
 In your virtual environment run: 
 
-`pip install pytest`
+`pip install --upgrade pytest`
 
 ## Writing your first test
 Setup your enviroment with the following file structure
