@@ -1,4 +1,5 @@
-## Install TensorFlow
+## Install TensorFlow
+
 https://www.tensorflow.org/install/pip
 
 Check you have the following versions:
@@ -20,7 +21,7 @@ $ sudo pip3 install -U virtualenv
 $ sudo pip install tensorflow==2.0.0-alpha0 
 ```
 
-Create a virtual environment for the development. This ensures that python3 and tensorFlow are configured and always running in the env.
+Create a virtual environment for the development. This ensures that python3 and TensorFlow are configured and always running in the env.
 
 ```
 $ virtualenv --system-site-packages -p python3 ./venv
@@ -36,10 +37,8 @@ $ pip install --upgrade tensorflow
 ```
 To see tensor flow, type ```$ pip list```
 
-Now in the virtual environment we're running python3.
 
-
-## Hello World in python
+## Basic TF Program
 
 https://www.sohamkamani.com/blog/2018/01/07/tensorflow-introduction/
 ```
