@@ -44,7 +44,8 @@ Run `pytest` again and your test should pass!
 ```
 In order to get the absolute path on everyone's computer, you need to use an absolute path: 
 ```
-# in test/connect4_test.py
+In test/connect4_test.py
+```
 Import os
 sys.path.isnert(0, os.path.abspath("lib"))
 ```
