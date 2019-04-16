@@ -11,3 +11,7 @@ To see if it works, run one of the included examples:
 ```
 python3 -m pygame.examples.aliens
 ```
+To see the source code examples included, find them on gitHub here: 
+https://github.com/pygame/pygame.git
+
+To run the examples from the terminal, in your virtual environment, type "Python <filename>.py"
