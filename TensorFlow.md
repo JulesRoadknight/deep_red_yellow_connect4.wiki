@@ -17,7 +17,7 @@ $ sudo pip install virtualenv
 
 $ sudo pip3 install -U virtualenv
 
-$ pip install tensorflow==2.0.0-alpha0 
+$ sudo pip install tensorflow==2.0.0-alpha0 
 ```
 
 Create a virtual environment for the development. This ensures that python3 and tensorFlow are configured and always running in the env.
