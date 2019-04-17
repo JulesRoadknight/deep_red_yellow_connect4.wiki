@@ -1,4 +1,4 @@
-## How to TDD the game
+# TDD the game
 
 1. Separate unit tests from feature tests.
 <br>```connect4_test.py``` for the unit tests
