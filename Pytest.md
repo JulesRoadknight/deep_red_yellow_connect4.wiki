@@ -41,7 +41,7 @@ def hello():
 ```
 
 Run `pytest` again and your test should pass!
-```
+
 ## Changing the variable path
 In order to get the absolute path on everyone's computer, you need to use an absolute path: 
 In test/connect4_test.py :
