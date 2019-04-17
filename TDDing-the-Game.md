@@ -1,4 +1,4 @@
-# TDD the game
+## TDD Connect4 game
 
 1. Separate unit tests from feature tests.
 <br>```connect4_test.py``` for the unit tests
