@@ -50,3 +50,64 @@ In test/connect4_test.py :
 import os
 sys.path.insert(0, os.path.abspath("lib"))
 ```
+
+## Mocking Input and Print Statements
+
+In this example we will mock input and output so we can test a command line interface based app. This simple app will ask for a name and output the 'Hello name'. We do this as you do not want tests to have to wait for a user input as this would be repetitive and mistake laden for larger apps.
+
+Production code 
+```
+def greet():
+    x = input("What is your name")
+    print("Hello {}".format(x))
+
+
+if __name__ == '__main__':
+    greet()
+```
+
+Test Code 
+```
+import pytest
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath('lib'))
+
+import hello as hello
+def test_greet():
+
+    def mock_input(s):
+        return "Steve"
+
+    hello.input = mock_input
+    output = []
+
+    hello.print = lambda s : output.append(s)
+    hello.greet()
+    assert output == ["Hello Steve"]
+
+```
+In this example we mock out the input function with our own function. In this case it returns "Steve". We also mock out print. By default, pytest captures the print statments and only displays them in a failing test. We want to test what is printed out though. We mock out print and have the string added to an array. We can then test the array to see if the string is there. 
+
+But how do we mock input when it is called multiple times? 
+
+```
+def mock_input(s):
+  inputs = ["First input", "Second input"]
+  return inputs.pop(0)
+
+hello.input = mock_input
+```
+
+Input is also able to print a string. `input("What is your name")` would wait on the user to reply below the question "What is your name". We can mock this as well.
+
+```
+output = []
+def mock_input(s):
+  output.append(s)
+  inputs = ["First input", "Second input"]
+  return inputs.pop(0)
+
+hello.input = mock_input
+```
