@@ -48,6 +48,7 @@ The numbers being printed out are the ```observation```. They are: position of t
 
 ## Example
 https://www.youtube.com/watch?v=3zeg7H6cAJw
+Tutorial notes on this are found here: https://pythonprogramming.net/openai-cartpole-neural-network-example-machine-learning-tutorial/
 
 ```
 pip install tensorflow (or tensorflow-gpu, but that needs dependencies)
