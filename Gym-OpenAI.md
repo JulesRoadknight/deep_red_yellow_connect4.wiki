@@ -28,7 +28,7 @@ pip install 'gym[atari]'
 ```
 ## Trained cartpole
 
-To see the cartpole learning, replace the code in the file with this:
+To see the trained cartpole, replace the code in the file with this:
 ```
 import gym
 env = gym.make('CartPole-v0')
