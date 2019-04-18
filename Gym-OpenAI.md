@@ -7,8 +7,9 @@ http://gym.openai.com/docs/
 pip install gym
 ```
 
-Create a cartpole.py file 
-Paste this code into it:
+## Dumb cartpole
+
+Create a cartpole.py file. This is an example of the cartpole not having been trained. Paste this code into it:
 
 ```
 import gym
@@ -25,6 +26,7 @@ To run MsPacman-v0, you need to install Atari, thus:
 ```
 pip install 'gym[atari]'
 ```
+## Trained Cartpole
 To see the cartpole learning, replace the code in the file with this:
 ```
 import gym
@@ -41,9 +43,6 @@ for i_episode in range(20):
             break
 env.close()
 ```
-- lower number of episodes >> better algorithm
-- uses tensorFlow 
-
 The numbers being printed out are the ```observation```. They are: position of the pole, position of the cart and some other data. 
 
 ## Example
@@ -62,8 +61,8 @@ env.reset ```<< gets the env started
 score_requirement << we're learning from random moves, so for every frame that has a score 50
 initial_games = 10000
 ```
-
-
+When choosing an algorithm:
+- lower number of episodes >> better algorithm
 
 
 
