@@ -15,3 +15,7 @@ To see the source code examples included, find them on gitHub here:
 https://github.com/pygame/pygame.git
 
 To run the examples from the terminal, in your virtual environment, type "Python filename.py"
+
+## Game Development in Python & PyGame
+
+https://youtu.be/ujOTNg17LjI
