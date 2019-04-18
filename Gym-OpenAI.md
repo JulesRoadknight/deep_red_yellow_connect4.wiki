@@ -41,3 +41,33 @@ for i_episode in range(20):
             break
 env.close()
 ```
+- lower number of episodes >> better algorithm
+- uses tensorFlow 
+
+- What are the numbers being printed out?
+It's position of the pole, position of the cart. 
+
+## Example
+https://www.youtube.com/watch?v=3zeg7H6cAJw
+
+```
+pip install tensorflow (or tensorflow-gpu, but that needs dependencies)
+pip install tflearn
+import gym, random, numpy as np, tflearn 
+
+LR = 1e^-3 [ie 0.001] ```<< this is the learning rate
+```env = gym.make('<environment name>')
+env.reset ```<< gets the env started
+```goal_steps = 500 ``` << every frame where we balance the pole, we get a score for every frame where the pole is still balanced 
+<br>
+score_requirement << we're learning from random moves, so for every frame that has a score 50
+initial_games = 10000
+```
+
+
+
+
+
+
+
+ 
