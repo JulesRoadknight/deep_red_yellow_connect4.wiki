@@ -21,5 +21,8 @@ env.close()
 ```
 Run the file with python ```cartpole.py```
 
-
+To run MsPacman-v0, you need to install Atari, thus:
+```
+pip install 'gym[atari]'
+```
 
