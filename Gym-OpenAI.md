@@ -25,7 +25,7 @@ To run MsPacman-v0, you need to install Atari, thus:
 ```
 pip install 'gym[atari]'
 ```
-To see the cartpole winning, replace the code in the file with this:
+To see the cartpole learning, replace the code in the file with this:
 ```
 import gym
 env = gym.make('CartPole-v0')
