@@ -54,11 +54,10 @@ pip install tensorflow (or tensorflow-gpu, but that needs dependencies)
 pip install tflearn
 import gym, random, numpy as np, tflearn 
 
-LR = 1e^-3 [ie 0.001] ```<< this is the learning rate
-```env = gym.make('<environment name>')
-env.reset ```<< gets the env started
-```goal_steps = 500 ``` << every frame where we balance the pole, we get a score for every frame where the pole is still balanced 
-<br>
+LR = 1e^-3 << [ie 0.001] this is the learning rate
+env = gym.make('<environment name>')
+env.reset << gets the env started
+goal_steps = 500 ``` << every frame where we balance the pole, we get a score for every frame where the pole is still balanced 
 score_requirement << we're learning from random moves, so for every frame that has a score 50
 initial_games = 10000
 ```
