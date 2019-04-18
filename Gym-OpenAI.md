@@ -52,12 +52,11 @@ Tutorial notes on this are found here: https://pythonprogramming.net/openai-cart
 
 1. Create the environment and define the learning parameters
 2. Create the training data
-3. Train the model based
+3. Train the model based on the training data
 
 ```
 pip install tensorflow (or tensorflow-gpu, but that needs dependencies)
 pip install tflearn
-
 ```
 
 ## Creating a New Environment
