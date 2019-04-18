@@ -50,6 +50,12 @@ The numbers being printed out are the ```observation```. They are: position of t
 https://www.youtube.com/watch?v=3zeg7H6cAJw
 Tutorial notes on this are found here: https://pythonprogramming.net/openai-cartpole-neural-network-example-machine-learning-tutorial/
 
+1. Create the environment and define the learning parameters
+2. Create the training data
+3. Train the model based
+
+## Create the environment
+
 ```
 pip install tensorflow (or tensorflow-gpu, but that needs dependencies)
 pip install tflearn
@@ -64,6 +70,12 @@ initial_games = 10000
 ```
 When choosing an algorithm:
 - lower number of episodes >> better algorithm
+
+## Create the training data
+
+## Train the neural network
+Use tensorflow
+
 
 ## Creating a New Environment
 
