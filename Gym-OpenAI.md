@@ -65,8 +65,13 @@ initial_games = 10000
 When choosing an algorithm:
 - lower number of episodes >> better algorithm
 
+## Creating a New Environment
 
+https://github.com/openai/gym/blob/master/docs/creating-environments.md
 
+## Research on Reinforcement Learning
+
+https://www.youtube.com/watch?v=3zeg7H6cAJw
 
 
  
