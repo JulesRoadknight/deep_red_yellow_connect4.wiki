@@ -54,37 +54,15 @@ Tutorial notes on this are found here: https://pythonprogramming.net/openai-cart
 2. Create the training data
 3. Train the model based
 
-## Create the environment
-
 ```
 pip install tensorflow (or tensorflow-gpu, but that needs dependencies)
 pip install tflearn
-import gym, random, numpy as np, tflearn 
 
-LR = 1e^-3 << [ie 0.001] this is the learning rate
-env = gym.make('<environment name>')
-env.reset << gets the env started
-goal_steps = 500 ``` << every frame where we balance the pole, we get a score for every frame where the pole is still balanced 
-score_requirement << we're learning from random moves, so for every frame that has a score 50
-initial_games = 10000
 ```
-When choosing an algorithm:
-- lower number of episodes >> better algorithm
-
-## Create the training data
-
-## Train the neural network
-Use tensorflow
-
 
 ## Creating a New Environment
 
-### openai docs
 https://github.com/openai/gym/blob/master/docs/creating-environments.md
-
-
-### Other help
-https://stackoverflow.com/questions/45068568/how-to-create-a-new-gym-environment-in-openai
 
 ## Research on Reinforcement Learning
 
