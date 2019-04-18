@@ -44,8 +44,7 @@ env.close()
 - lower number of episodes >> better algorithm
 - uses tensorFlow 
 
-- What are the numbers being printed out?
-It's position of the pole, position of the cart. 
+The numbers being printed out are the ```observation```. They are: position of the pole, position of the cart and some other data. 
 
 ## Example
 https://www.youtube.com/watch?v=3zeg7H6cAJw
