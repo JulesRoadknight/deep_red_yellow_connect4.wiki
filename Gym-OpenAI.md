@@ -52,6 +52,7 @@ Tutorial notes on this are found here: https://pythonprogramming.net/openai-cart
 
 1. Create the environment and define the learning parameters
 2. Create the training data
+   Training data contains the observations, and the actual output (the action you took)
 3. Create the neural network
 4. Train the model based on the training data
 
