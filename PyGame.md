@@ -24,3 +24,40 @@ https://youtu.be/ujOTNg17LjI
 
 https://inventwithpython.com/blog/2011/06/10/new-game-source-code-four-in-a-row/
 http://inventwithpython.com/fourinarow.zip
+
+## Setting up
+
+1. Import
+
+```
+import  pygame
+from pygame.locals import *
+import connect4.py
+```
+2. define main()
+```
+def main():
+
+pygame init()
+
+# code here
+if __name__ == '__main__':
+    main()
+
+3. Define display variables as constants outside def main():
+```
+WINDOWWIDTH = 640 # width of the program's window, in pixels
+WINDOWHEIGHT = 480 
+```
+
+4. To keep the display open you need a loop:
+
+```
+While True:
+   pass
+```
+
+5. To display the window, you need a flip function:
+```
+pygame.display.flip()
+```
