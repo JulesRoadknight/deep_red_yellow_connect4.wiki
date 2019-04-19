@@ -27,6 +27,8 @@ http://inventwithpython.com/fourinarow.zip
 
 ## Setting up
 
+PyGame docs here: https://www.pygame.org/docs/ref/surface.html
+
 1. Import the modules and libraries
 
 ```
@@ -69,3 +71,7 @@ pygame.display.flip()
     for event in pygame.event.get()
 ```
 
+7. Adding a box to the display:
+```
+pygame.Rect(left, top, width, height)
+```
