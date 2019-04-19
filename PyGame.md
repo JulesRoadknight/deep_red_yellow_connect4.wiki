@@ -19,3 +19,8 @@ To run the examples from the terminal, in your virtual environment, type "Python
 ## Game Development in Python & PyGame
 
 https://youtu.be/ujOTNg17LjI
+
+## Connect4 GUI for Connect4
+
+https://inventwithpython.com/blog/2011/06/10/new-game-source-code-four-in-a-row/
+
