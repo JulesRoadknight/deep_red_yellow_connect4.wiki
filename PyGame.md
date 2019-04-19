@@ -110,3 +110,12 @@ def main():
 if __name__ == "__main__" :
    main()
 ```
+
+8. To add an image, import it, then load it into spacce with use .blit(image) method:
+
+```
+IMAGE = pygame.image.load("image path")
+DISPLAYSURF.blit(IMAGE, (100, 100))
+```
+
+9. To display the image multiple times
