@@ -66,6 +66,6 @@ pygame.display.flip()
 6. To make sure you can quit, set a loop:
 ```
  while running:
-for event in pygame.event.get()
+    for event in pygame.event.get()
 ```
 
