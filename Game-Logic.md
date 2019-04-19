@@ -7,19 +7,7 @@ This wiki page will look to explain how the connect 4 is played and won followed
 
 Is a 6 high, 7 long. 
 
----------------
-|  |  |  |  |  |  |  |
----------------
-|  |  |  |  |  |  |  |
----------------
-|  |  |  |  |  |  |  |
----------------
-|  |  |  |  |  |  |  |
----------------
-|  |  |  |  |  |  |  |
----------------
-|  |  |  |  |  |  |  |
----------------
+![alt text](https://github.com/Jimjule/deep_red_yellow_connect4/blob/master/images/connect4_diagram.png)
 
 ### Playing the game
 Players take turns. A player drops a counter in a column. The counter falls to the bottom most open space in the column. The next player then takes their turn. To win the game you must get 4 of your tokens in a line. The line can be horizontal, vertical or diagonal. The game is drawn when all slots are taken up. 
