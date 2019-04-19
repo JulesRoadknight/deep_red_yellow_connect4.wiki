@@ -129,5 +129,21 @@ j = 1 # resets the while loop
 ```
 10. Adding tokens, moving tokens into the board
 
-create a game in the main()
+   create a game object inside of main()
+```
+game = c4.conect4()
+```
+   create an event listener for MOUSEBUTTONDOWN inside while running == true
+```
+while running:
+  for event in pygame.event.get():
+  if event.type == pygame.QUIT:  <<< this is hitting the "x" button to close the window
+  running = False
+  if event.type == MOUSEBUTTON:
+   <this is the first button in column 1>
+```
+```print(event.pos)``` <<< will give us the position of the mouseclick. We want to put events at the top of each column. 
+
+
+
 
