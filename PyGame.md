@@ -27,14 +27,15 @@ http://inventwithpython.com/fourinarow.zip
 
 ## Setting up
 
-1. Import
+1. Import the modules and libraries
 
 ```
 import  pygame
 from pygame.locals import *
 import connect4.py
 ```
-2. define main()
+
+2. Define main()
 ```
 def main():
 
@@ -43,7 +44,7 @@ pygame init()
 # code here
 if __name__ == '__main__':
     main()
-
+```
 3. Define display variables as constants outside def main():
 ```
 WINDOWWIDTH = 640 # width of the program's window, in pixels
