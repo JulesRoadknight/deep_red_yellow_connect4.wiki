@@ -75,3 +75,38 @@ pygame.display.flip()
 ```
 pygame.Rect(left, top, width, height)
 ```
+
+This code creates a black display with a white square box in it:
+```
+import pygame
+from pygame.locals import *
+# import sys
+# import os
+#
+# sys.path.insert(0, os.path.abspath("lib"))
+# import connect4 as c4
+WINDOWWIDTH = 400
+WINDOWHEIGHT = 400
+BOARDWIDTH = 7
+BOARDHEIGHT = 6
+
+
+def main():
+   global DISPLAYSURF
+   background_colour = (1,1,1)
+   (width, height) = (300, 200)
+   DISPLAYSURF = pygame.display.set_mode((width, height))
+   pygame.display.set_caption('Tutorial 1')
+   DISPLAYSURF.fill(background_colour)
+   board = pygame.Rect((25,25),(50,50))
+   pygame.draw.rect(DISPLAYSURF,(255,255,255), board)
+   pygame.display.flip()
+   running = True
+   while running:
+       for event in pygame.event.get():
+           if event.type == pygame.QUIT:
+               running = False
+
+if __name__ == "__main__" :
+   main()
+```
