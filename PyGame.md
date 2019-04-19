@@ -120,9 +120,14 @@ DISPLAYSURF.blit(IMAGE, (100, 100))
 
 9. To display the image multiple times we use a while loop, and inside that loop we called ```DISPLAYSURF.blit(IMAGE, (i*100, j*100))```
 ```
-while i <6:
-   while j < 7:
+while i <7:
+   while j < 8:
       DISPLAYSURF.blit(IMAGE, (i*100, j*100))
     j += 1
   i += 1
+j = 1 # resets the while loop
 ```
+10. Adding tokens, moving tokens into the board
+
+create a game in the main()
+
