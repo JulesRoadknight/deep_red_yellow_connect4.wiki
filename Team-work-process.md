@@ -11,7 +11,7 @@
 
 ## Blog
 
-- daily rotation per person
+- Here is our <a href="https://medium.com/deep-red-yellow">Blog</a>! Team members can contribute. 
 
 ## Wiki
 
