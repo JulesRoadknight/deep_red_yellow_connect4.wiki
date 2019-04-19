@@ -118,4 +118,11 @@ IMAGE = pygame.image.load("image path")
 DISPLAYSURF.blit(IMAGE, (100, 100))
 ```
 
-9. To display the image multiple times
+9. To display the image multiple times we use a while loop, and inside that loop we called ```DISPLAYSURF.blit(IMAGE, (i*100, j*100))```
+```
+while i <6:
+   while j < 7:
+      DISPLAYSURF.blit(IMAGE, (i*100, j*100))
+    j += 1
+  i += 1
+```
