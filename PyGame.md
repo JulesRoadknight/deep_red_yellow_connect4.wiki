@@ -139,7 +139,9 @@ while running:
   for event in pygame.event.get():
   if event.type == pygame.QUIT:  <<< this is hitting the "x" button to close the window
   running = False
-  if event.type == MOUSEBUTTON:
+  if event.type == MOUSEBUTTON:  <<< if we click on a button
+   print(event.pos[0])
+   if eventpos([0]) < 200 and eventpost([0]) > 100
    <this is the first button in column 1>
 ```
 ```print(event.pos)``` <<< will give us the position of the mouseclick. We want to put events at the top of each column. 
