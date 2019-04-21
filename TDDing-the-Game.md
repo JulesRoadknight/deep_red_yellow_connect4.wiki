@@ -10,6 +10,7 @@
 <br>```def mock_input(s):```
 5. The next simplest scenario is: player2 wins with the fewest amount of moves
 <br>```test_simplest_player2_win():```
+6. Continue to build the complexity of games until the game is fully developed and maintains 100% test coverage
 
 
 ## TDDing the interface
