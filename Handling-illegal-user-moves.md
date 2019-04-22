@@ -5,22 +5,11 @@ Otherwise, the game changes the board with the user's move.
 
 ```
 def start(self):
-       player = 2
-       not_over = True
-       turn = 1
-       while not_over and turn <= 42 :
-           if player == 1 :
-               player = 2
-           else:
-               player = 1
+# some code here
            self.move(player) .  <<< this is the changed version
            self.show_board()
-           not_over = not self.gameover()
-           turn += 1
-       if not_over == True:
-           print(“It’s a Draw!“)
-       else:
-           print(f’Player {player} wins’)
+# rest of code
+
 ```
 
 2. Changed move method in connect4.py to output the message if the move is out of bounds: 
@@ -40,15 +29,7 @@ def test_illegal_move_prompts_for_legal_move():
     output = []
     input_values = [1,8,2,1,2,1,2,1] <<< you need to pass it a full game (ie both players' turns)
 
-    def mock_input(s):
-        output.append(s)
-        return input_values.pop(0)
-
-    c4.input = mock_input
-    c4.print = lambda s : output.append(s)
-
-    game = c4.Connect4()
-    game.start()
+# rest of code here
 
     assert output.count("Please enter a number from 1-7") == 1
 ```
