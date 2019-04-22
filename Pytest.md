@@ -111,3 +111,9 @@ def mock_input(s):
 
 hello.input = mock_input
 ```
+## Install test coverage
+```
+pip install pytest-coverage
+```
+then run ```pytest``` with ```pytest --cov lib```
+
