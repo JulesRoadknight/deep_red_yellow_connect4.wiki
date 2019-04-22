@@ -6,7 +6,7 @@ Otherwise, the game changes the board with the user's move.
 ```
 def start(self):
 # some code here
-           self.move(player) .  <<< this is the changed version
+           self.move(player)  <<< this is the changed version
            self.show_board()
 # rest of code
 
