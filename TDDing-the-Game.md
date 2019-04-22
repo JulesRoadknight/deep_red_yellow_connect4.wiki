@@ -12,6 +12,8 @@
 <br>```test_simplest_player2_win():```
 6. Continue to build the complexity of games until the game is fully developed and maintains 100% test coverage
 
+etc...
+
 
 ## TDDing the interface
 
