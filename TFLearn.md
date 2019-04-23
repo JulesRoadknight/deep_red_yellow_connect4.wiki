@@ -14,7 +14,7 @@ So I reverted back to the previous version - TensorFlow 1.13.1 and then uninstal
 
 ```
 pip uninstall tensorflow
-pip install tensorflow-1.13.1
+pip install tensorflow==1.13.1
 pip uninstall tensorflow_estimator
 pip install tensorflow_estimator
 ```
