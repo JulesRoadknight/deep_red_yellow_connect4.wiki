@@ -9,7 +9,8 @@
 
 ## Don't use TensorFlow 2.0
 
-there are missing modules and packages. 
+There are missing modules and packages. 
+So I reverted back to the previous version - TensorFlow 1.13.1 and then uninstalled and re-installed ```tensorflow_estimator```
 
 ```
 pip inistall tensorflow
