@@ -13,7 +13,7 @@ There are missing modules and packages.
 So I reverted back to the previous version - TensorFlow 1.13.1 and then uninstalled and re-installed ```tensorflow_estimator```
 
 ```
-pip inistall tensorflow
+pip uninstall tensorflow
 pip install tensorflow-1.13.1
 pip uninstall tensorflow_estimator
 pip install tensorflow_estimator
